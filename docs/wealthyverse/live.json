@@ -1,7 +1,7 @@
 {
-  "bundleId": "web-202612270821",
-  "url": "https://github.com/cryptofedge/FEDGE-2.O/releases/download/live-web-202612270821/web-202612270821.zip",
-  "checksum": "fd1f8bc753ffeb516960a360690a894cb71e7d9c61743d4f453d4a173c4e3e57",
-  "sizeInBytes": 29111303,
+  "bundleId": "web-202612271037",
+  "url": "https://github.com/cryptofedge/FEDGE-2.O/releases/download/live-web-202612271037/web-202612271037.zip",
+  "checksum": "c77d508941233fc06dfb24a984d89fc7294be41ca66e44985dd89b8efe713144",
+  "sizeInBytes": 29634430,
   "minVersionCode": 13
 }
