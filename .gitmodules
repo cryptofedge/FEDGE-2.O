@@ -1,0 +1,3 @@
+[submodule "tools/worldclaw-lite"]
+	path = tools/worldclaw-lite
+	url = https://github.com/YinzhuCheng/worldclaw-lite.git
